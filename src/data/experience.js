@@ -5,17 +5,18 @@ const experienceData = [
     id: "therapiai",
     companyNamePortfolio: "TherapiAI (網資科技股份有限公司)",
     jobTitle: "AI Engineer",
-    description: "Worked as AI Engineer who experienced in building and optimizing Machine Learning/Deep Learning pipelines and applications with a focus on performance, scalability, and user experience. Skilled in machine learning, deep learning, and computer vision, including developing AI-powered solutions to streamline workflows and improve user engagement.",
+    description: "Works on the backend engine of an enterprise agentic-AI platform for the life-sciences industry, covering the agent runtime, workflow execution, MCP tool integration, and ML training engine, and develops AI agents for drug-development research, biologics analysis, and regulated (GMP) document work.",
     logo: base + "/experience-md/therapiai/image1.png",
     mdFile: base + "/experience-md/therapiai.md",
     title: "AI Engineer",
     company: "TherapiAI (網資科技股份有限公司), Taipei, Taiwan 02/2026 – Present",
-    skills: "Machine Learning, Pytorch, Python, Docker",
+    skills: "Python, FastAPI, LLM Agents, MCP, PyTorch, scikit-learn, XGBoost, PostgreSQL, MongoDB, Docker, Kubernetes",
     jobs: [
 
-      "Built an MCP server integrating OpenAlex and web search APIs to power an AI research agent, engineering its tool-calling workflow, system prompt, and authenticated Streamable HTTP integration for reliable multi-step research.",
-      "Enhanced a company-wide ML/DL platform by improving statistical model evaluation, adding end-to-end regression support, strengthening reproducibility and explainability, and maintaining a clean, reliable codebase.",
-      "Built a POC applying computer vision techniques to preprocess image data, validating its end-to-end value by training and evaluating models on the preprocessed data using the company's DL/ML pipeline."
+      "Built and improved AI agents that help life-science teams research drugs, analyze proteins, and update regulated quality documents, connecting them to public scientific databases so every answer is backed by cited sources.",
+      "Improved the accuracy and reliability of these AI agents by testing them against real user scenarios, fixing incorrect answers, and setting up automated checks so issues are caught before release.",
+      "Enhanced the platform's no-code model training feature, which lets users train their own prediction models without writing code, by adding new model types, more trustworthy accuracy reports, and explanations of how each model reaches its results.",
+      "Delivered a wide range of platform improvements and bug fixes, increasing system stability and working closely with the team to ship changes quickly."
     ],
     isShownInResume: true
   },

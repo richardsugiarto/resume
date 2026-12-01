@@ -26,7 +26,7 @@ function About() {
                         </Grid>
                         <Grid item md={6} xs={12}>
                             <p style={{ textAlign: 'justify' }}>
-                                Richard Sugiarto is a Software Engineer focused in AI, <b>Machine Learning</b>, and <b>Python development</b>. He has built AI systems, including an <b>MCP-based AI research-matchmaking agent</b> with a custom tool-calling backend (OpenAlex and web verification) and system prompt for reliable multi-step research workflows. He also strengthened a company-wide <b>DL/ML platform</b> by improving statistical rigour, expanding model capabilities, and delivering reliable, reproducible model evaluation at scale, and previously developed an <b>AI-powered lead qualification system</b> using llama and Zapier for real-time automation.
+                                Richard Sugiarto is a Software Engineer focused on <b>AI agents</b>, <b>Machine Learning</b>, and <b>Python backend development</b>. He works on the backend engine of an <b>enterprise agentic-AI platform for the life-sciences industry</b>, covering the agent runtime, workflow execution, and <b>MCP tool integration</b>, and builds AI agents for drug-development research, biologics analysis, and GMP document change control. He has also strengthened the platform's <b>no-code ML/DL training engine</b> with regression support, statistically rigorous evaluation, and SHAP-based explainability, and previously developed an <b>AI-powered lead qualification system</b> using Llama and Zapier for real-time automation.
                             </p>
                         </Grid>
                     </Grid>
