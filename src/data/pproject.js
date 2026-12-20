@@ -2,6 +2,14 @@ const base = process.env.PUBLIC_URL || ""
 
 const pprojectData = [
     {
+        id: "aichat_agents",
+        coverImage: base + "/pproject-md/aichat_agents/chat.png",
+        description: "A full-stack app for creating AI agents and chatting with them. Replies stream in live from a local or cloud model, and every conversation is remembered.",
+        mdFile: base + "/pproject-md/aichat_agents.md",
+        title: "Aichat: Build Your Own AI Agents",
+        skills: "Python, FastAPI, LangChain, LangGraph, PostgreSQL, React, Docker, Ollama, Google Gemini"
+    },
+    {
         id: "helmet_presence_detection",
         coverImage: base + "/pproject-md/helmet_presence_detection/helmet_detection_output.jpg",
         description: "A lightweight, multi-stage pipeline to detect motorcyclists and determine helmet presence in dashcam images by combining a YOLO-based object detector and a ResNet-18 helmet classifier.",
